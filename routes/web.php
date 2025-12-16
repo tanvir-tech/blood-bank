@@ -20,6 +20,9 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Authentication routes
+Auth::routes();
+
 Route::middleware('auth')->group(function () {
     // Donor routes
     Route::prefix('donor')->name('donor.')->group(function () {
@@ -60,3 +63,7 @@ Route::middleware('auth')->group(function () {
         Route::get('/reports', [AdminController::class, 'reports'])->name('reports');
     });
 });
+
+Auth::routes();
+
+Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');

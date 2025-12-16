@@ -1,0 +1,22 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Custom Overrides
+body {
+    background: transparent !important;
+}
+
+#app {
+    background: transparent !important;
+}
+
+main {
+    background: linear-gradient(to bottom right, #fef2f2, #fee2e2, #fecdd3) !important;
+}
+
